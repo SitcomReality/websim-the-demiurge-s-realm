@@ -6,7 +6,36 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div id="game-container">
+  <div id="welcome-screen">
+    <h1>The Demiurge's Realm</h1>
+    <div id="high-scores">
+      <h2>Highest Believers</h2>
+      <ul id="high-scores-list"></ul>
+    </div>
+    <button id="start-game">Begin Your Reign</button>
+    <button id="info-button">How to Reign</button>
+  </div>
+
+  <div id="info-screen" class="hidden">
+    <h2>How to Reign as the Demiurge</h2>
+    <p>You are the Demiurge, creator of a false reality that traps spirits. Protect your realm from seekers who search for gnosis (sacred knowledge).</p>
+    <ul>
+      <li><strong>Create Illusions</strong> - Distract and influence seekers</li>
+      <li><strong>Suppress Knowledge</strong> - Convert enlightened seekers back to believers</li>
+      <li><strong>Distract Seekers</strong> - Turn regular seekers into loyal believers</li>
+    </ul>
+    <p>Keep your realm stability above 0% and collect 100 believers to win!</p>
+    <button id="return-from-info">Return</button>
+  </div>
+
+  <div id="game-over-screen" class="hidden">
+    <h2 id="game-over-title">Game Over</h2>
+    <p id="game-over-message"></p>
+    <p>Believers: <span id="final-score">0</span></p>
+    <button id="return-to-welcome">Return to Welcome Screen</button>
+  </div>
+
+  <div id="game-container" class="hidden">
     <div id="realm"></div>
     <div id="control-panel">
       <div id="score-panel">
@@ -23,7 +52,20 @@
       </div>
     </div>
   </div>
-  <script src="script.js"></script>
+  
+  <script type="importmap">
+  {
+    "imports": {
+      "gameState": "./js/gameState.js",
+      "buildings": "./js/buildings.js",
+      "seekers": "./js/seekers.js",
+      "illusions": "./js/illusions.js",
+      "ui": "./js/ui.js",
+      "storage": "./js/storage.js"
+    }
+  }
+  </script>
+  <script src="js/main.js" type="module"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>

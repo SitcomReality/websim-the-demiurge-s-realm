@@ -90,6 +90,70 @@ button:active {
   font-style: italic;
 }
 
+.hidden {
+  display: none !important;
+}
+
+#welcome-screen, #game-over-screen, #info-screen {
+  width: 100%;
+  max-width: 600px;
+  background-color: #151520;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border: 1px solid #333;
+  box-shadow: 0 0 30px rgba(100, 100, 200, 0.3);
+}
+
+h1, h2 {
+  color: #9999cc;
+  margin-bottom: 10px;
+}
+
+#high-scores {
+  background-color: #1a1a2a;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#high-scores-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+#high-scores-list li {
+  padding: 5px;
+  border-bottom: 1px solid #333;
+}
+
+#start-game, #return-to-welcome, #return-from-info {
+  padding: 15px 30px;
+  background-color: #2d2d6d;
+  color: #ccccff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.2em;
+  transition: all 0.2s ease;
+  margin-top: 10px;
+}
+
+#info-button {
+  padding: 10px 20px;
+  background-color: #2d4d3d;
+  color: #ccffcc;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
 .seeker {
   position: absolute;
   width: 12px;
@@ -125,3 +189,40 @@ button:active {
   box-shadow: 0 0 15px #ffff00;
 }
 
+.building {
+  position: absolute;
+  border-radius: 4px;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.church {
+  width: 30px;
+  height: 40px;
+  background-color: #a0a0c0;
+}
+
+.library {
+  width: 40px;
+  height: 30px;
+  background-color: #c0a080;
+}
+
+.pub {
+  width: 30px;
+  height: 30px;
+  background-color: #805030;
+}
+
+.park {
+  width: 50px;
+  height: 50px;
+  background-color: #305030;
+  border-radius: 50%;
+}
+
+.home {
+  width: 25px;
+  height: 25px;
+  background-color: #808080;
+}
